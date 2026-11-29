@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" namespace="https://kie.org/bpmn/_53C6C006-C12B-4B16-8DE5-F88EBB8D97E7" id="_0D2128C1-6B62-496B-934F-3FA88A4C5D9A" name="BPMN_CCB78FD3-CD56-444A-AF16-DC38257C92D1" targetNamespace="https://kie.apache.org/bpmn/_3536485C-8A11-4D6E-A5F2-D9BD708E6014" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:drools="http://www.jboss.org/drools" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <process id="test" isExecutable="true" drools:adHoc="false">
+    <startEvent id="_E7B25F48-372F-4A2D-ADBD-9C44AD3A1874">
+      <outgoing>_6AE495B1-2105-4DFF-B9F9-1CCA5CE3C3FD</outgoing>
+    </startEvent>
+    <endEvent id="_4D8BECB3-C21C-4504-ADEB-2B0D2EBE09B4">
+      <incoming>_50D04F79-1516-4EBB-BEFE-6069D5E70BAB</incoming>
+    </endEvent>
+    <scriptTask id="_71BF0F67-9C62-46CC-A119-EA49DECEDC75" name="New Task">
+      <extensionElements>
+        <drools:metaData name="customAsync">
+          <drools:metaValue>false</drools:metaValue>
+        </drools:metaData>
+        <drools:metaData name="customAutoStart">
+          <drools:metaValue>false</drools:metaValue>
+        </drools:metaData>
+      </extensionElements>
+      <incoming>_6AE495B1-2105-4DFF-B9F9-1CCA5CE3C3FD</incoming>
+      <outgoing>_50D04F79-1516-4EBB-BEFE-6069D5E70BAB</outgoing>
+    </scriptTask>
+    <sequenceFlow id="_6AE495B1-2105-4DFF-B9F9-1CCA5CE3C3FD" sourceRef="_E7B25F48-372F-4A2D-ADBD-9C44AD3A1874" targetRef="_71BF0F67-9C62-46CC-A119-EA49DECEDC75" />
+    <sequenceFlow id="_50D04F79-1516-4EBB-BEFE-6069D5E70BAB" sourceRef="_71BF0F67-9C62-46CC-A119-EA49DECEDC75" targetRef="_4D8BECB3-C21C-4504-ADEB-2B0D2EBE09B4" />
+  </process>
+  <bpmndi:BPMNDiagram id="_9F53853A-13A5-467A-B0C0-0F1FE667F3B1">
+    <bpmndi:BPMNPlane id="_35B9633A-D451-4F94-A06D-15AF8D127861">
+      <bpmndi:BPMNShape id="_E3EC27CF-1FC6-42EE-AF60-C9629C275DCC" bpmnElement="_E7B25F48-372F-4A2D-ADBD-9C44AD3A1874">
+        <dc:Bounds x="160" y="160" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="_ED68B7E4-1766-454C-AD5E-DC47A7C71E74" bpmnElement="_71BF0F67-9C62-46CC-A119-EA49DECEDC75">
+        <dc:Bounds x="320" y="140" width="180" height="100" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="_8518F701-2BBB-4746-A70B-36E9811D1CA5" bpmnElement="_4D8BECB3-C21C-4504-ADEB-2B0D2EBE09B4">
+        <dc:Bounds x="620" y="160" width="60" height="60" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="_D7582D5E-0B30-4A14-A24D-97A5DD8EB23B-AUTO-SOURCE-AUTO-TARGET" bpmnElement="_6AE495B1-2105-4DFF-B9F9-1CCA5CE3C3FD" sourceElement="_E3EC27CF-1FC6-42EE-AF60-C9629C275DCC" targetElement="_ED68B7E4-1766-454C-AD5E-DC47A7C71E74">
+        <di:waypoint x="190" y="190" />
+        <di:waypoint x="410" y="190" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="_5F0FE4D2-646C-44B1-9F1D-E30C336A8F10-AUTO-SOURCE-AUTO-TARGET" bpmnElement="_50D04F79-1516-4EBB-BEFE-6069D5E70BAB" sourceElement="_ED68B7E4-1766-454C-AD5E-DC47A7C71E74" targetElement="_8518F701-2BBB-4746-A70B-36E9811D1CA5">
+        <di:waypoint x="410" y="190" />
+        <di:waypoint x="650" y="190" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</definitions>
